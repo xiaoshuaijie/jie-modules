@@ -4,3 +4,5 @@ modules:
   - https://github.com/xiaoshuaijie/MS5837.git
   - https://github.com/FHU-RoboMaster/Encoder.git
   - https://github.com/xiaoshuaijie/RMMotorAncient.git
+  - id: xiaoshuaijie/DMimu
+    repo: https://github.com/xiaoshuaijie/dm_imu.git
