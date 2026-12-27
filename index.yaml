@@ -6,3 +6,8 @@ modules:
   - https://github.com/xiaoshuaijie/RMMotorAncient.git
   - id: xiaoshuaijie/DMimu
     repo: https://github.com/xiaoshuaijie/dm_imu.git
+  - https://github.com/xiaoshuaijie/SuperPower.git
+  - https://github.com/xiaoshuaijie/PowerControl.git
+  - https://github.com/xiaoshuaijie/Chassis.git
+  - https://github.com/xiaoshuaijie/Gimbal.git
+  - https://github.com/xiaoshuaijie/InfantryLauncher.git
